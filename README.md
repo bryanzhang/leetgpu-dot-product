@@ -1,5 +1,7 @@
 # leetgpu-dot-product
 
+> **Deprecated:** this repository has moved to [bryanzhang/leetgpu-cuda](https://github.com/bryanzhang/leetgpu-cuda/tree/main/dot-product), directory `dot-product/`, with its full history. It is archived and no longer updated.
+
 A local stand-in for the LeetGPU [Dot Product](https://leetgpu.com/challenges/dot-product) judge,
 for iterating without using the daily submission limit.
 
